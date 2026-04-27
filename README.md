@@ -1,5 +1,6 @@
 # Examen_3_temperaturas_Udea
-Integrahtes:
+Integrantes:
 
 JHAKAYRA CARDONA MONTIEL
+
 ANDRES FERNEY BUITRAGO SUAREZ
